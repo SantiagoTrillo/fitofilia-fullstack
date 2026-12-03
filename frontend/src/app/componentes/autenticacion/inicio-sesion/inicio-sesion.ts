@@ -32,13 +32,4 @@ export class InicioSesion {
       if (usuarioAutenticado) void this.router.navigate(["cargando"])
     } else this.toastService.mostrarToast("Campos del formulario inválidos", "error")
   }
-
-  protected async iniciarSesionRapido(): Promise<void> {
-    const usuarioAutenticado: UsuarioInterface | null = await this.sesionService.iniciarSesion(
-      "santitrillo07@gmail.com",
-      "Fitofilia2026"
-    )
-
-    if (usuarioAutenticado) void this.router.navigate(["cargando"])
-  }
 }
